@@ -147,7 +147,7 @@ By combining product provenance, QR-based authentication, and blockchain technol
 
 ## License
 
-Copyright © 2026 Akshat Kumar Tank. All rights reserved.
+Copyright © 2026 Akshat Kumar Taank. All rights reserved.
 
 No permission is granted to copy, modify, redistribute, or commercially use this source code without prior written consent.
 
